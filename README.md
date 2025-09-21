@@ -23,7 +23,7 @@ An interactive **EV Sales Prediction Web App** built with **Flask**, **Scikit-le
 ---
 
 ## 🚀 Complete Process (From Start to Finish)
-1. **Create Project Folder** Example: `D:\ev_sales_app`  
+1. **Create Project Folder** Example: `D:\EV_Sales.git`  
 2. **Create & Activate Virtual Environment**  
    - Windows: `python -m venv venv` → `venv\Scripts\activate`  
    - macOS/Linux: `python3 -m venv venv` → `source venv/bin/activate`  
@@ -40,7 +40,7 @@ An interactive **EV Sales Prediction Web App** built with **Flask**, **Scikit-le
 6. **Initialize Git & Push to GitHub**  
    ```bash
    git init
-   git remote add origin https://github.com/afridmd12/ev_sales_app.git
+   git remote add origin https://github.com/Zakir-ai/EV_Sales.git
    git add .
    git commit -m "Initial commit"
    git push -u origin main
@@ -62,8 +62,8 @@ An interactive **EV Sales Prediction Web App** built with **Flask**, **Scikit-le
 ---
 
 ## 💻 Run Locally
-1. Clone repo: `git clone https://github.com/afridmd12/ev_sales_app.git`  
-2. Navigate: `cd ev_sales_app`  
+1. Clone repo: `git clone https://github.com/Zakir-ai/EV_Sales.git`  
+2. Navigate: `cd EV_Sales`  
 3. Create virtual environment & activate  
 4. Install dependencies: `pip install -r requirements.txt`  
 5. Run app: `python app.py`  
@@ -77,6 +77,3 @@ An interactive **EV Sales Prediction Web App** built with **Flask**, **Scikit-le
 
 ---
 
-## 📝 Author
-👤 Mohammed Afrid  
-📌 GitHub: [afridmd12](https://github.com/afridmd12/ev_sales_app.git)
